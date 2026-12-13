@@ -192,9 +192,7 @@ excluded from Git.
 
 ## Releases and licensing
 
-Version tags run the gated Release workflow: tests and security checks, then
-platform builds, packaging and publication. GitHub Actions publishes the release;
-local builds validate changes before tagging.
+For an authorized release, push a new `vX.Y.Z` tag. GitHub Actions runs CI and publishes the release. Local builds validate changes before tagging.
 Linux x86-64 tar archives and Windows x86-64 ZIP archives contain both executables
 under `bin/`, documentation and license notices under `share/wifi-cap2hashcat/`,
 source commit provenance and SHA-256 checksums. Published releases are immutable.
