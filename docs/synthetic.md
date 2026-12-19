@@ -8,7 +8,7 @@ Build both executables with `cargo +1.90.0 build --release --locked`, or build o
 the generator with `cargo +1.90.0 build --release --locked --bin wifi-capture-synth`.
 The Windows executable is `target/release/wifi-capture-synth.exe`; Linux omits
 `.exe`. Starting with v0.3.0, both executables are included under `bin/` in the
-Windows and Linux [release archives](https://github.com/securecodelabs/wifi-cap2hashcat-public/releases).
+Windows and Linux [release archives](https://github.com/securecodelabs/wifi-cap2hashcat/releases).
 
 ```powershell
 .\target\release\wifi-capture-synth.exe --output full.pcapng --password ABCDEF12
@@ -108,4 +108,4 @@ Use the release archive's checksum and bundled `SHA256SUMS` for release binaries
 
 UTF-8 test passwords are supported, for example `--password 'ąžuolas1' --unknown-suffix 1`. Lengths and unknown suffixes count bytes. The suffix must start at a UTF-8 character boundary. Non-ASCII unknown bytes use `?b`; a one-byte unknown decimal suffix uses `?d`. The generated mask must be passed with `--mode mask --mask` to the v2 engine/client.
 
-The matched-source v2 test is `wifi-recovery-deploy-public/tests/acceptance.py local`, taking explicit API/client/engine/helper/generator/converter paths. It generates both PCAP and PCAPNG, converts them and actually recovers ASCII, Lithuanian and transliterated passwords through the real client/API. The standalone synthetic pipeline also requires `--wordlists` and `--catalog` for the v2 API.
+The matched-source v2 test is `wifi-recovery-deploy/tests/acceptance.py local`, taking explicit API/client/engine/helper/generator/converter paths. It generates both PCAP and PCAPNG, converts them and actually recovers ASCII, Lithuanian and transliterated passwords through the real client/API. The standalone synthetic pipeline also requires `--wordlists` and `--catalog` for the v2 API.
